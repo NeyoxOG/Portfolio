@@ -1,0 +1,16 @@
+:root {
+  --bg: #0f1222;
+  --text: #f4f7ff;
+  --accent: #5b7cfa;
+  --card: #171b31;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, sans-serif; background: var(--bg); color: var(--text); }
+.container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+.grid { display: grid; gap: 16px; }
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.card { background: var(--card); border: 1px solid #222844; border-radius: 16px; padding: 16px; }
+.btn { display: inline-block; border-radius: 12px; background: var(--accent); color: #fff; border: none; padding: 10px 14px; text-decoration: none; }
+.input { width: 100%; padding: 10px; border-radius: 10px; border: 1px solid #333b5e; background: #0d1124; color: #fff; }
+.badge { font-size: 12px; border-radius: 999px; padding: 2px 8px; background: #2b3359; }
+.nav { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
