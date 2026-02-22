@@ -1,0 +1,12 @@
+name = "collin-portfolio-api"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "collin_portfolio"
+database_id = "REPLACE_ME"
+
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "collin-portfolio-media"
